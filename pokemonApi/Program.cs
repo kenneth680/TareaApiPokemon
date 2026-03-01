@@ -3,6 +3,7 @@ using System.Threading.Tasks;
 using PokemonApp.AppServices;
 using Personaje.Modelos;
 
+//Kenneth Edgardo Ramirez Alvarez_20241900233
 class Program
 {
     static PokemonService servicio = new PokemonService();
